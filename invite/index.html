@@ -6,9 +6,9 @@
 <title>Pulse Invitation</title>
 <meta name="robots" content="noindex">
 <style>
-  :root { color-scheme: light dark; --accent: #7f35ff; }
-  body { font: 17px/1.5 -apple-system, system-ui, sans-serif; margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: #f5f5f7; color: #1d1d1f; }
-  @media (prefers-color-scheme: dark) { body { background: #000; color: #f5f5f7; } }
+  :root { color-scheme: light dark; --bg: #f5f5f3; --text: #1c1b1a; --muted: #5f5d59; --accent: #4f3ab0; --fill: #4f3ab0; --rule: rgba(28,27,26,.12); }
+  @media (prefers-color-scheme: dark) { :root { --bg: #131312; --text: #f2f1ed; --muted: #b5b3ac; --accent: #a99be6; --fill: #5b47c2; --rule: rgba(255,255,255,.12); } }
+  body { font: 17px/1.5 -apple-system, system-ui, sans-serif; margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; background: var(--bg); color: var(--text); }
   main { width: 100%; max-width: 420px; box-sizing: border-box; padding: 24px 16px; text-align: center; }
   /* The app's PulseMark (PulseMarkView.swift): rings r=38/23 and a core
      r=8 in a 100-unit box, stroke 6, on the #4E00D4 -> #7F35FF tile with
@@ -25,7 +25,7 @@
   @media (prefers-reduced-motion: reduce) { .ring, .core { animation: none; } .ring { opacity: .35; } }
   h1 { font-size: 28px; margin: 0 0 8px; }
   p { opacity: .7; margin: 0 0 12px; }
-  a.button { display: block; margin: 28px 0 14px; padding: 15px; border-radius: 14px; background: var(--accent); color: #fff; font-weight: 600; text-decoration: none; }
+  a.button { display: block; margin: 28px 0 14px; padding: 15px; border-radius: 14px; background: var(--fill); color: #fff; font-weight: 600; text-decoration: none; }
   .small { font-size: 14px; }
   .error { color: #d4521f; opacity: 1; }
 </style>

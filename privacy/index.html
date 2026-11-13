@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pulse Privacy Policy</title>
 <style>
-  :root { color-scheme: light dark; --accent: #7f35ff; }
-  body { font: 17px/1.6 -apple-system, system-ui, sans-serif; margin: 0; background: #f5f5f7; color: #1d1d1f; }
-  @media (prefers-color-scheme: dark) { body { background: #000; color: #f5f5f7; } a { color: #a978fe; } }
+  :root { color-scheme: light dark; --bg: #f5f5f3; --text: #1c1b1a; --muted: #5f5d59; --accent: #4f3ab0; --fill: #4f3ab0; --rule: rgba(28,27,26,.12); }
+  @media (prefers-color-scheme: dark) { :root { --bg: #131312; --text: #f2f1ed; --muted: #b5b3ac; --accent: #a99be6; --fill: #5b47c2; --rule: rgba(255,255,255,.12); } }
+  body { font: 17px/1.6 -apple-system, system-ui, sans-serif; margin: 0; background: var(--bg); color: var(--text); }
   main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; box-sizing: border-box; }
-  .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; margin-bottom: 28px; }
-  .brand span { width: 28px; height: 28px; border-radius: 7px; background: linear-gradient(135deg, #4e00d4, #7f35ff); display: inline-block; }
+  .brand { display: flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 700; margin-bottom: 28px; color: var(--text); text-decoration: none; }
+  .brand img { width: 36px; height: 36px; border-radius: 9px; display: block; }
   h1 { font-size: 32px; line-height: 1.2; margin: 0 0 6px; }
   h2 { font-size: 20px; margin: 32px 0 8px; }
-  .meta { opacity: .6; font-size: 15px; margin-bottom: 24px; }
+  .meta { color: var(--muted); font-size: 15px; margin-bottom: 24px; }
   ul { padding-left: 22px; }
   li { margin: 4px 0; }
   a { color: var(--accent); }
@@ -23,16 +23,16 @@
 </head>
 <body>
 <main>
-<div class="brand"><span></span>Pulse</div>
+<a class="brand" href="https://pulse-io.com"><img src="/mail/pulse-icon.png" alt="">Pulse</a>
 <h1>Privacy Policy</h1>
-<div class="meta">Effective 6 November 2026</div>
+<div class="meta">Effective 13 November 2026</div>
 
 <p>Pulse is an app for controlling your own smart home. It connects to <strong>your</strong> Home Assistant server, and your home's devices, history and settings live there, not with us. This policy explains the small amount of information Pulse's own service keeps, why, and what you can do about it.</p>
 <p>Pulse is provided by Karim Hallab ("we"). Questions: <a href="mailto:info@pulse-io.com">info@pulse-io.com</a>.</p>
 
 <h2>What we keep</h2>
 <ul>
-  <li><strong>Your Pulse account.</strong> Your email address and name, held by our sign-in provider, Clerk. We never see your password.</li>
+  <li><strong>Your Pulse account.</strong> Your email address, name and password, held by our sign-in provider, Supabase. Your password is stored there only in hashed form; we never see it.</li>
   <li><strong>The homes you connect.</strong> Each home's name and web address, and an access token for it, stored encrypted (AES-256-GCM). This lets our service send your notifications while the app is closed. The token carries the rights of the Home Assistant account that connected the home, so it could be used to see and control everything that account can. We use it to read your devices' states for notifications, the doorbell and the AI features below. We never use it to control your devices or change your automations or settings. The only changes it makes are to sign-ins: it signs in the people you invite, under their own Home Assistant accounts, and removes Pulse's own sign-ins once they're replaced. It appears as "Pulse Push" in your Home Assistant profile (Security), where you can revoke it at any time; notifications stop until the home is connected again.</li>
   <li><strong>Your settings for each home.</strong> Your notification rules and alert choices, whether a home is muted, the names and order you give your homes, which person in the home is you, and whether you share your whereabouts with your household (see "Your location").</li>
   <li><strong>Your phones.</strong> A push-notification token for each device you sign in on, and the count shown on the app icon.</li>
@@ -48,7 +48,7 @@
 <h2>What stays on your phone or in your home</h2>
 <ul>
   <li><strong>Your location.</strong> If you turn on Share My Location, your phone sends its location <strong>directly to your Home Assistant</strong>, not through our service, and we don't store it. Your household sees where you are in Pulse only if you turn on <em>Share with Family</em> (off by default); otherwise they see "Not sharing". Home Assistant itself keeps your location, and its administrators can see it there.</li>
-  <li><strong>Voice commands</strong> are turned into text on your phone. Pulse tries to understand them on the phone first, then asks your Home Assistant. Only a sentence neither understands goes to our service and on to Anthropic's Claude (see "Voice and Ask Pulse").</li>
+  <li><strong>Voice commands</strong> are turned into text on your phone in English. If you choose Arabic, your iPhone sends what you say to Apple's speech recognition to be turned into text, as Apple's own dictation does; Pulse asks before the first time. Pulse tries to understand the text on the phone first, then asks your Home Assistant. Only a sentence neither understands goes to our service and on to Anthropic's Claude (see "Voice and Ask Pulse").</li>
   <li><strong>Camera video and sound</strong> come from your Home Assistant, or your camera recorder, to your phone. They don't pass through or get stored by our service.</li>
   <li><strong>Your microphone</strong> is used only while you speak to Pulse or talk through a camera or doorbell. Talking goes from your phone straight to your Home Assistant or recorder and on to the camera; it doesn't pass through our service and isn't recorded.</li>
   <li><strong>Pictures on notifications.</strong> When a notification shows a camera picture, your phone fetches it from your Home Assistant with your own sign-in. Our service and Apple only carry the notification's text.</li>
@@ -64,16 +64,16 @@
 <p><strong>Describe your own</strong>: when an administrator types what they'd like (an automation, a scene, an alert, or a change such as renaming a room), that sentence and the same summary of the home go to Claude to prepare it. Nothing changes in the home until they review it and confirm. We don't keep the sentence.</p>
 
 <h2>Voice and Ask Pulse</h2>
-<p>Both are part of the AI plan, and an administrator can turn voice off for any person. When neither your phone nor your Home Assistant understands a voice command, or when you type a question in Ask Pulse, Pulse sends the sentence, with the names, rooms, kinds and current states of the accessories you're allowed to use, to our service and on to Anthropic's Claude. Pulse checks every suggested action against what you may use before doing it, and never unlocks, opens a door or gate, or disarms an alarm without your tap. We don't store the sentence or the reply.</p>
+<p>While Pulse is in beta, voice is available to everyone, with a daily limit; Ask Pulse is part of the AI plan. You're asked to agree before your first voice request goes to Claude, and turning off Voice Assistant in Settings withdraws that agreement. An administrator can turn voice off for any person. When neither your phone nor your Home Assistant understands a voice command, or when you type a question in Ask Pulse, Pulse sends the sentence, with the names, rooms, kinds and current states of the accessories you're allowed to use, to our service and on to Anthropic's Claude. Pulse checks every suggested action against what you may use before doing it, and never unlocks, opens a door or gate, or disarms an alarm without your tap. We don't store the sentence or the reply.</p>
 
 <h2>Who we share it with</h2>
 <p>Only the companies that run parts of Pulse for us, and only what each needs:</p>
 <ul>
-  <li><strong>Clerk</strong>: sign-in and accounts.</li>
+  <li><strong>Supabase</strong>: sign-in and accounts (your email, name and hashed password).</li>
   <li><strong>Fly.io</strong>: hosts our service and its database, in the United States.</li>
-  <li><strong>Apple</strong>: delivers push notifications; Apple Maps estimates drive times.</li>
+  <li><strong>Apple</strong>: delivers push notifications; Apple Maps estimates drive times; turns Arabic voice commands into text, if you choose Arabic.</li>
   <li><strong>Anthropic</strong>: AI Suggestions, describe your own, voice and Ask Pulse, as above.</li>
-  <li><strong>Resend</strong>: emails a business enquiry to our team.</li>
+  <li><strong>Resend</strong>: sends the sign-in and confirmation codes you ask for, and emails a business enquiry to our team.</li>
   <li><strong>Google Maps</strong>: only if you choose to get directions, in Google's app.</li>
 </ul>
 <p>We don't sell your information, show ads, or use advertising or analytics trackers.</p>
