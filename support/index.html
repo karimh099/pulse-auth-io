@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulse Support</title>
+<style>
+  :root { color-scheme: light dark; --bg: #f5f5f3; --text: #1c1b1a; --muted: #5f5d59; --accent: #4f3ab0; --fill: #4f3ab0; --rule: rgba(28,27,26,.12); }
+  @media (prefers-color-scheme: dark) { :root { --bg: #131312; --text: #f2f1ed; --muted: #b5b3ac; --accent: #a99be6; --fill: #5b47c2; --rule: rgba(255,255,255,.12); } }
+  body { font: 17px/1.6 -apple-system, system-ui, sans-serif; margin: 0; background: var(--bg); color: var(--text); }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; box-sizing: border-box; }
+  .brand { display: flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 700; margin-bottom: 28px; color: var(--text); text-decoration: none; }
+  .brand img { width: 36px; height: 36px; border-radius: 9px; display: block; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 6px; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  h3 { font-size: 17px; margin: 22px 0 4px; }
+  .meta { color: var(--muted); font-size: 15px; margin-bottom: 24px; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  .note { font-size: 15px; opacity: .75; border-left: 3px solid var(--accent); padding-left: 12px; }
+  footer { margin-top: 48px; font-size: 14px; opacity: .6; }
+</style>
+</head>
+<body>
+<main>
+<a class="brand" href="https://pulse-io.com"><img src="/mail/pulse-icon.png" alt="">Pulse</a>
+<h1>Support</h1>
+<div class="meta">Help with the Pulse app for iPhone and iPad</div>
+
+<p>Write to <a href="mailto:info@pulse-io.com">info@pulse-io.com</a> with your question, the device you use and, if something went wrong, roughly when. We usually answer within two working days.</p>
+<p class="note">In the app, Settings › Share Diagnostics Log attaches the app's recent technical log to a message you choose where to send. It helps us find a problem faster; send it only if you're happy to.</p>
+
+<h2>What you need</h2>
+<ul>
+  <li>An iPhone or iPad on iOS 18 or later.</li>
+  <li>Your own <a href="https://www.home-assistant.io">Home Assistant</a> server, reachable from the internet (for example through Home Assistant Cloud or your own address) if you want Pulse away from home.</li>
+  <li>A Home Assistant account on that server. Pulse signs in on Home Assistant's own page and never sees your password.</li>
+</ul>
+
+<h2>Getting started</h2>
+<ul>
+  <li><strong>Connecting your own home:</strong> create a Pulse account, choose I have Home Assistant, enter your invite code, then your server's address. Pulse is invite-only for now; the code comes with the link you were sent.</li>
+  <li><strong>Invited to someone's home:</strong> open the invitation link or scan its QR code. You don't need a code or a Home Assistant password.</li>
+</ul>
+
+<h2>Common questions</h2>
+<h3>Notifications don't arrive</h3>
+<ul>
+  <li>Check iOS Settings › Notifications › Pulse is allowed, with Time Sensitive on for doorbells and alarms.</li>
+  <li>In Pulse, Settings › Notifications: each kind (critical alerts, warnings, accessories and automations) has its own switch on each device.</li>
+  <li>Pulse's service sends notifications through a sign-in called "Pulse Push" in your Home Assistant profile. If it was revoked, notifications stop until the home is connected again: an administrator can reconnect it in Settings › Homes.</li>
+</ul>
+<h3>Someone sees too much, or too little</h3>
+<p>Administrators choose what each person sees in Manage People. Those choices limit what Pulse shows; they don't change what that person's Home Assistant account can do.</p>
+<h3>Deleting your account</h3>
+<p>Settings › Pulse Account › Delete Pulse Account deletes your Pulse account and what our service keeps for you. Your Home Assistant and everything in it stay as they are.</p>
+
+<h2>Important</h2>
+<p>Pulse is a convenience, not a monitored alarm or an emergency service. Notifications depend on your devices, your Home Assistant, your internet and Apple's delivery. In an emergency, call your local emergency number.</p>
+
+<footer>Pulse · <a href="/privacy/">Privacy Policy</a> · <a href="/terms/">Terms of Use</a> · Pulse isn't affiliated with or endorsed by Home Assistant or the Open Home Foundation.</footer>
+</main>
+</body>
+</html>
