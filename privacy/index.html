@@ -25,27 +25,28 @@
 <main>
 <a class="brand" href="https://pulse-io.com"><img src="/mail/pulse-icon.png" alt="">Pulse</a>
 <h1>Privacy Policy</h1>
-<div class="meta">Effective 10 December 2026</div>
+<div class="meta">Effective 12 December 2026</div>
 
 <p>Pulse is an app for controlling your own smart home. It connects to <strong>your</strong> Home Assistant server, and your home's devices, history and settings live there, not with us. This policy explains the small amount of information Pulse's own service keeps, why, and what you can do about it.</p>
 <p>Pulse is provided by Karim Hallab ("we"). Questions: <a href="mailto:info@pulse-io.com">info@pulse-io.com</a>.</p>
 
 <h2>What we keep</h2>
 <ul>
-  <li><strong>Your Pulse account.</strong> Your email address, name and password, held by our sign-in provider, Supabase. Your password is stored there only in hashed form; we never see it.</li>
+  <li><strong>Your Pulse account.</strong> Your email address, name and password, held by our sign-in provider, Supabase, and the language Pulse writes its emails to you in (English, Arabic or French, from your phone's language). Your password is stored there only in hashed form; we never see it.</li>
   <li><strong>The homes you connect.</strong> Each home's name and web address, and an access token for it, stored encrypted (AES-256-GCM). This lets our service send your notifications while the app is closed. The token carries the rights of the Home Assistant account that connected the home, so it could be used to see and control everything that account can. We use it to read your devices' states for notifications, Smart Alerts, the doorbell and the AI features below. We never use it to control your devices or change your automations or settings. The only changes it makes are to sign-ins: it signs in the people you invite, under their own Home Assistant accounts, and removes Pulse's own sign-ins once they're replaced. It appears as "Pulse Push" in your Home Assistant profile (Security), where you can revoke it at any time; notifications stop until the home is connected again.</li>
   <li><strong>Your settings for each home.</strong> Your notification rules and alert choices, whether a home is muted, the names and order you give your homes, which person in the home is you, and whether you share your whereabouts with your household (see "Your location").</li>
   <li><strong>Your phones.</strong> A push-notification token for each device you sign in on, the count shown on the app icon, and the phone's time zone, so quiet hours and the Morning Summary follow you when you travel. Each phone also keeps a random install key, sent with its registration, so that when a different Pulse account signs in on it, the previous account's notifications to that phone can be stopped.</li>
   <li><strong>Your home's latest device states.</strong> The most recent state of each device (for example "on" or "locked"), so a notification can say what changed. People's and phones' locations are removed before this is stored.</li>
   <li><strong>Invitations.</strong> The name (and email, if you add one) of someone you invite, and the sign-in our service uses on their behalf for your home, stored encrypted. When they join, which Pulse account accepted it.</li>
-  <li><strong>Smart Alerts.</strong> To notice what's unusual in a home (equipment running much longer or more often than it usually does, more energy used than usual, an appliance drawing more than it did), our service learns each home's usual patterns from its devices' readings: run times and starts of equipment such as a generator, boiler or pump over the last few weeks, and daily energy use. They're kept while the home is connected, deleted with it, and an accessory not seen for 60 days is forgotten. Recent Smart Alerts and the ones you snoozed are kept for 30 days. These patterns never include where anyone is.</li>
-  <li><strong>Alerts in progress.</strong> Warnings and critical alerts that are still active for a home, and the timers behind them (for example "open for 10 minutes"), so they carry on correctly if our service restarts. They're removed once they end.</li>
+  <li><strong>Smart Alerts.</strong> To notice what's unusual in a home (equipment running much longer or more often than it usually does, more energy used than usual, an appliance drawing more than it did), our service learns each home's usual patterns from its devices' readings: run times and starts of equipment such as a generator, boiler or pump over the last few weeks, daily energy use, each day's solar from every string of panels, and the battery's highest charge and health. They're kept while the home is connected, deleted with it, and an accessory not seen for 60 days is forgotten. Recent Smart Alerts and the ones you snoozed are kept for 30 days. These patterns never include where anyone is.</li>
+  <li><strong>Alerts.</strong> Warnings and critical alerts for a home, the timers behind them (for example "open for 10 minutes"), when each began and ended, and what it said: so they carry on correctly if our service restarts, and so the notification list in the app can show what happened. An alert that has ended is listed for a week and deleted after 30 days.</li>
   <li><strong>Automation requests.</strong> When someone in a home asks its administrators for an automation: what they asked, who asked, and the administrator's answer. Kept until the request, the person's membership or the home is deleted.</li>
   <li><strong>Invite codes.</strong> Pulse is invite-only for now. We keep the codes we issue and, when one is used, which Pulse account used it and when.</li>
   <li><strong>Your plan.</strong> Which plan you're on and when it started.</li>
   <li><strong>AI Suggestions</strong>, if an administrator turned them on for a home: their agreement and choices, and the suggestions we generated for it (see below).</li>
   <li><strong>Your AI agreements.</strong> Each time you agree to, or withdraw from, Voice Assistant or AI Suggestions: when, and which version of the wording you saw. Deleted with your account.</li>
   <li><strong>Business enquiries.</strong> If you ask about Pulse for business: your company, name and contact details.</li>
+  <li><strong>Weekly Digest.</strong> If an administrator turns it on for themselves: that choice, the day and hour they picked, when it was last sent, and a key for its unsubscribe link. To write each email, our service reads the week's energy readings (solar, use, the generator, the battery, fuel tanks) from the home's Home Assistant and lists the alerts that person would have seen in the app. The email isn't kept, and it never says where anyone is or shows camera pictures.</li>
   <li><strong>Waitlists.</strong> If you tap Tell Me When Pulse Opens, or ask to hear when Pulse Box can be ordered: your account's email address and name, when you asked, and whether we've emailed you. We email you once about what you asked for, and nothing else.</li>
 </ul>
 
@@ -56,7 +57,7 @@
   <li><strong>Camera video and sound</strong> come from your Home Assistant, or your camera recorder, to your phone. They don't pass through or get stored by our service.</li>
   <li><strong>Your microphone</strong> is used only while you speak to Pulse or talk through a camera or doorbell. Talking goes from your phone straight to your Home Assistant or recorder and on to the camera; it doesn't pass through our service and isn't recorded.</li>
   <li><strong>Pictures on notifications.</strong> When a notification shows a camera picture, your phone fetches it from your Home Assistant with your own sign-in. Our service and Apple only carry the notification's text. Descriptions of what a camera picture shows are made on your iPhone.</li>
-  <li><strong>Camera alerts.</strong> If your camera recorder recognises faces or number plates, our service reads the names it reports from your Home Assistant and puts them in notifications to the home's administrators. It doesn't receive or keep the pictures.</li>
+  <li><strong>Camera alerts.</strong> If your camera recorder recognises faces or number plates, our service reads the names it reports from your Home Assistant and puts them in notifications to the home's administrators. It doesn't receive or keep the pictures. If your recorder listens for sounds (a smoke alarm, glass breaking, a dog barking, knocking), our service reads which sound it reported, for Smart Alerts; it never receives the sound itself.</li>
   <li><strong>The House Guide</strong> (Wi-Fi details, check-in times, notes for guests) is stored in your Home Assistant, where anyone with an account in that home can read it. So are equipment service histories (Maintenance).</li>
   <li><strong>Share Diagnostics Log</strong> in Settings attaches the app's recent technical log to a message you send, to whomever you choose. Nothing is sent unless you do.</li>
   <li><strong>Your Home Assistant password.</strong> You sign in on Home Assistant's own page; Pulse never sees or stores your password. The sign-in Home Assistant gives back is kept in your phone's keychain, and the app then talks to your server directly.</li>
@@ -79,7 +80,7 @@
   <li><strong>Fly.io</strong>: hosts our service and its database, in the United States.</li>
   <li><strong>Apple</strong>: delivers push notifications; Apple Maps estimates drive times; turns Arabic voice commands into text, if you choose Arabic.</li>
   <li><strong>Anthropic</strong>: AI Suggestions, describe your own, voice and Ask Pulse, as above.</li>
-  <li><strong>Resend</strong>: sends the sign-in and confirmation codes you ask for, emails a business enquiry or waitlist request to our team, and sends the one email you asked for from a waitlist.</li>
+  <li><strong>Resend</strong>: sends the sign-in and confirmation codes you ask for, emails a business enquiry or waitlist request to our team, sends the one email you asked for from a waitlist, and sends the Weekly Digest if you turn it on (your email address and what the digest says).</li>
   <li><strong>Google Maps</strong>: only if you choose to get directions, in Google's app.</li>
 </ul>
 <p>We don't sell your information, show ads, or use advertising or analytics trackers.</p>
@@ -101,7 +102,7 @@
 <ul>
   <li>To provide Pulse to you (your account, your homes, notifications, Smart Alerts, invitations): because it's needed for the service you asked for.</li>
   <li>The AI features (Voice Assistant, Ask Pulse, AI Suggestions): only with your agreement, which you can withdraw at any time in the app.</li>
-  <li>Waitlists: because you asked to be told.</li>
+  <li>Waitlists and the Weekly Digest: because you asked for them. Turn the digest off in the app (Settings › Notifications › Weekly Email) or with the link at the foot of every digest.</li>
   <li>Service logs and security: our legitimate interest in keeping Pulse working and safe.</li>
 </ul>
 
